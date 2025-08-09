@@ -1,0 +1,27 @@
+# QF Award Links — GitHub Pages
+
+Static PWA to open one-tap award searches for SYD→CPH (editable dates/sites).
+
+## Quick Publish (Web UI)
+
+1. Create a new repo on GitHub, e.g. **qf-award-links** (Public).
+2. Click **Add file → Upload files**, drag everything from this folder.
+3. Commit to **main**.
+4. Go to **Settings → Pages**:
+   - Source: **Deploy from a branch**
+   - Branch: **main** / **/** (root)
+   - Save.
+5. Wait 1–2 minutes, your site becomes live at:
+   **https://YOUR-USERNAME.github.io/qf-award-links/**
+
+Open that URL in Safari on iPhone → Share → **Add to Home Screen**.
+
+## What’s inside
+- `index.html` – the app (JS embedded)
+- `manifest.json` – PWA manifest
+- `sw.js` – service worker (basic offline)
+- `icons/` – app icons
+- `.nojekyll` – prevents Jekyll from interfering with `sw.js`
+
+## Customise defaults
+Open `index.html` and change the default origin/destination and dates at the top controls, or just use the UI in the app.
